@@ -7,3 +7,11 @@ The team working on the project is made of two people
 
 # Project description
 Analyse and design an ATM system  
+our project contains the following : 
+* Problem description
+* System requirement
+* Functional and Non-functional requirements
+* Use case diagram
+* activity diagram
+* class diagram
+* sequence diagram
